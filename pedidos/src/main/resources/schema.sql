@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS pedidos (
+    id UUID PRIMARY KEY,
+    kit_id BIGINT NOT NULL CHECK (kit_id > 0),
+    quantidade INTEGER NOT NULL CHECK (quantidade > 0),
+    solicitante VARCHAR(100) NOT NULL,
+    status VARCHAR(10) NOT NULL CHECK (status IN ('PENDENTE', 'CONFIRMADO', 'RECUSADO')),
+    criado_em TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP NOT NULL
+);

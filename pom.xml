@@ -23,5 +23,6 @@
 
     <modules>
         <module>mensagens</module>
+        <module>pedidos</module>
     </modules>
 </project>
