@@ -25,5 +25,6 @@
         <module>mensagens</module>
         <module>pedidos</module>
         <module>estoque</module>
+        <module>retiradas</module>
     </modules>
 </project>
